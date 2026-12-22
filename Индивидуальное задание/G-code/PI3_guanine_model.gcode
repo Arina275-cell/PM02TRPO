@@ -26053,3 +26053,4 @@ M104 S0
 ;SETTING_3 erial_print_temperature = 205\\nskirt_brim_speed = 20\\nskirt_gap = 2
 ;SETTING_3 \\nskirt_line_count = 3\\nspeed_print = 35\\nspeed_travel = 80\\ntop_
 ;SETTING_3 bottom_thickness = 1\\nwall_thickness = 1\\n\\n"]}
+
